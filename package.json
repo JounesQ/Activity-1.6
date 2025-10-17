@@ -1,5 +1,5 @@
 {
-  "name": "ITE-18 Activity 1.6",
+  "name": "ite-18-activity-1.6",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -8,7 +8,7 @@
     "build": "vite build"
   },
   "devDependencies": {
-    "vite": "^4.0.4"
+    "vite": "^4.5.14"
   },
   "dependencies": {
     "three": "^0.148.0"
